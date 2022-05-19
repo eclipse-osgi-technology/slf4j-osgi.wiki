@@ -111,7 +111,7 @@ After the push, the release will be built and released into the `staging` reposi
 
 * Go to `https://github.com/osgi/slf4j-osgi/releases/tag/V1` and create a GitHub Release for the `V1` tag. Set the release title to:
 
-`OSGi Testing Support V1`
+`SLF4J Binding for OSGi Log Service V1`
 
 and set the description to include a link the the release wiki page 
 
