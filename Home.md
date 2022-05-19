@@ -4,6 +4,7 @@ This wiki is for general slf4j-osgi project information.
 
 ## Release notes
 
+* [1.7.2](Release-Notes-1.7.2)
 * [1.7.1](Release-Notes-1.7.1)
 * [1.7.0](Release-Notes-1.7.0)
 
