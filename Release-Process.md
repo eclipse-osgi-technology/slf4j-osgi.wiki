@@ -50,6 +50,7 @@ git branch --force release main
 ```
 
 * In `pom.xml` change `<revision>V1-SNAPSHOT</revision>` to `<revision>V2-SNAPSHOT</revision>`.
+* In `src/main/java/org/slf4j/impl/package-info.java` change `V1` to `V2` in the `@Version` annotation.
 
 Build `main` and push:
 
